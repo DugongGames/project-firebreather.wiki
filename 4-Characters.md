@@ -1,4 +1,4 @@
-**[The 'Elder Dragons']**
+**['Elder Dragons']**
 
 **[Ryu]**
 
